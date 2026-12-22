@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using these materials."
+title: "Watkins's conjecture on modular degrees and finite adjoint Selmer groups"
+authors:
+  - family-names: Yang
+    given-names: Xiuzhi
+repository-code: "https://github.com/HandsomeSteven666/watkins-conjecture-modular-degrees"
+keywords:
+  - elliptic curves
+  - modular degrees
+  - Selmer groups
+  - Galois deformations
+preferred-citation:
+  type: unpublished
+  title: "Watkins's conjecture on modular degrees and finite adjoint Selmer groups"
+  authors:
+    - family-names: Yang
+      given-names: Xiuzhi
+  year: 2026
+  url: "https://github.com/HandsomeSteven666/watkins-conjecture-modular-degrees"

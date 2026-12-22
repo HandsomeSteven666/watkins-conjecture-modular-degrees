@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+support/ecdata/curvedata.* binary
+support/ecdata/README.md -text
+support/ecdata/LICENSE -text
